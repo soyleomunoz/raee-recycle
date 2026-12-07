@@ -87,5 +87,7 @@
       ]
     ],
     "titulo_blog": "Blog"
-  }
+  },
+  "nombre_html": "<span style=\"color:#1B2430\">RAEE</span><span style=\"color:#16A34A\">-Recycle</span>",
+  "creditos_html": "Hecho con <span style=\"font-size:.8em\">💚</span> en Córdoba, Argentina · Desarrollado por <a href=\"https://gestixpro.cl/\" target=\"_blank\" rel=\"noopener\" style=\"color:#050d1f;font-weight:inherit;text-decoration:none\">Gestix<span style=\"color:#00c2e0\">Pro</span></a>"
 }

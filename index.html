@@ -1928,8 +1928,8 @@
     $('#ft-c4').innerHTML =
       '<li>' + ICONS.pin + '<span>' + t.contact.loc + '</span></li>' +
       '<li>' + ICONS.phone + '<a href="' + WA_DEFAULT_URL + '" target="_blank" rel="noopener" class="phone-link">+54 9 3516 01-6158</a></li>';
-    $('#ft-copy').textContent = '© ' + new Date().getFullYear() + ' ' + t.footer.copy;
-    $('#ft-made').innerHTML = t.footer.credit + ' · Desarrollado por <a href="https://gestixpro.cl/" target="_blank" rel="noopener">GestixPro</a>';
+    $('#ft-copy').innerHTML = '© ' + new Date().getFullYear() + ' ' + t.footer.copy.replace('RAEE-Recycle', '<span style="color:#FFFFFF">RAEE</span><span style="color:#38BDF8">-Recycle</span>');
+    $('#ft-made').innerHTML = t.footer.credit.replace('💛', '<span style="font-size:.8em">💚</span>') + ' · Desarrollado por <a href="https://gestixpro.cl/" target="_blank" rel="noopener" style="color:#f5f9ff;font-weight:inherit;text-decoration:none">Gestix<span style="color:#00c2e0">Pro</span></a>';
 
     /* WhatsApp */
     $('#whatsapp-fab').href = WA_DEFAULT_URL;
